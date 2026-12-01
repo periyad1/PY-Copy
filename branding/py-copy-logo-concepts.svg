@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" font-family="SF Pro Display, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="gA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B2140"/>
+      <stop offset="1" stop-color="#0E4A5C"/>
+    </linearGradient>
+    <linearGradient id="gB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0C3B36"/>
+      <stop offset="1" stop-color="#127C63"/>
+    </linearGradient>
+    <linearGradient id="gC" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1A1740"/>
+      <stop offset="1" stop-color="#5B3FA8"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="580" fill="#f6f7f9"/>
+  <text x="600" y="48" text-anchor="middle" font-size="30" font-weight="700" fill="#1b2430">PY-Copy — Konsep Ikon</text>
+
+  <!-- ============ A : Copy stack + sirkuit ============ -->
+  <g transform="translate(70,90)">
+    <rect width="320" height="320" rx="74" fill="url(#gA)"/>
+    <rect width="320" height="150" rx="74" fill="url(#sheen)"/>
+    <!-- sirkuit -->
+    <g stroke="#5EEAD4" stroke-width="3" fill="none" opacity="0.55" stroke-linecap="round">
+      <path d="M34 78 H104"/><path d="M34 250 H96"/>
+      <path d="M286 96 H226"/><path d="M286 236 H214"/>
+    </g>
+    <g fill="#5EEAD4" opacity="0.85">
+      <circle cx="34" cy="78" r="6"/><circle cx="34" cy="250" r="6"/>
+      <circle cx="286" cy="96" r="6"/><circle cx="286" cy="236" r="6"/>
+    </g>
+    <!-- copy stack -->
+    <rect x="128" y="74" width="132" height="162" rx="20" fill="none" stroke="#9FE8FF" stroke-width="8" opacity="0.9"/>
+    <rect x="86" y="104" width="132" height="162" rx="20" fill="#EAFBFF" stroke="#2FA8C7" stroke-width="6"/>
+    <g fill="#2FA8C7"><circle cx="112" cy="134" r="7"/><circle cx="140" cy="134" r="7"/></g>
+    <rect x="104" y="168" width="96" height="12" rx="6" fill="#A9DCE8"/>
+    <rect x="104" y="192" width="70" height="12" rx="6" fill="#A9DCE8"/>
+    <text x="160" y="300" text-anchor="middle" font-size="40" font-weight="800" fill="#EAFBFF" letter-spacing="2">PY</text>
+  </g>
+  <text x="230" y="452" text-anchor="middle" font-size="22" font-weight="700" fill="#1b2430">A — Copy stack + sirkuit</text>
+
+  <!-- ============ B : Drive → Folder ============ -->
+  <g transform="translate(440,90)">
+    <rect width="320" height="320" rx="74" fill="url(#gB)"/>
+    <rect width="320" height="150" rx="74" fill="url(#sheen)"/>
+    <!-- memory card / drive -->
+    <g>
+      <path d="M70 110 h70 a10 10 0 0 1 10 10 v110 a10 10 0 0 1 -10 10 h-70 a10 10 0 0 1 -10 -10 v-92 l20 -28 z"
+            fill="#DFF7EE" stroke="#0C3B36" stroke-width="5"/>
+      <g fill="#1EA981"><rect x="78" y="126" width="12" height="26" rx="3"/><rect x="98" y="126" width="12" height="26" rx="3"/><rect x="118" y="126" width="12" height="26" rx="3"/></g>
+    </g>
+    <!-- arrow -->
+    <g stroke="#9BF4CE" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M150 175 H206"/>
+    </g>
+    <path d="M202 158 L232 175 L202 192 Z" fill="#9BF4CE"/>
+    <!-- folder -->
+    <path d="M196 150 h40 l14 18 h46 a12 12 0 0 1 12 12 v70 a12 12 0 0 1 -12 12 h-100 a12 12 0 0 1 -12 -12 v-88 a12 12 0 0 1 12 -12 z"
+          fill="#EAFBFF" stroke="#0C3B36" stroke-width="5"/>
+    <text x="160" y="300" text-anchor="middle" font-size="40" font-weight="800" fill="#EAFBFF" letter-spacing="2">PY</text>
+  </g>
+  <text x="600" y="452" text-anchor="middle" font-size="22" font-weight="700" fill="#1b2430">B — Drive → Folder</text>
+
+  <!-- ============ C : Monogram PY + copy offset ============ -->
+  <g transform="translate(810,90)">
+    <rect width="320" height="320" rx="74" fill="url(#gC)"/>
+    <rect width="320" height="150" rx="74" fill="url(#sheen)"/>
+    <g stroke="#C4B5FD" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round">
+      <path d="M40 60 H110"/><path d="M280 260 H210"/>
+    </g>
+    <g fill="#C4B5FD" opacity="0.85"><circle cx="40" cy="60" r="6"/><circle cx="280" cy="260" r="6"/></g>
+    <!-- offset ghost (copy) -->
+    <text x="178" y="222" text-anchor="middle" font-size="150" font-weight="800" fill="#ffffff" opacity="0.18" letter-spacing="-6">PY</text>
+    <!-- main -->
+    <text x="160" y="212" text-anchor="middle" font-size="150" font-weight="800" fill="#F3EEFF" letter-spacing="-6">PY</text>
+    <!-- node accents -->
+    <g fill="#C4B5FD"><circle cx="96" cy="150" r="7"/><circle cx="236" cy="246" r="7"/></g>
+    <text x="160" y="296" text-anchor="middle" font-size="22" font-weight="700" fill="#D6CCF5" letter-spacing="4">COPY</text>
+  </g>
+  <text x="970" y="452" text-anchor="middle" font-size="22" font-weight="700" fill="#1b2430">C — Monogram PY + copy</text>
+
+  <text x="600" y="520" text-anchor="middle" font-size="18" fill="#5a6572">Pilih A / B / C — nanti saya rapikan versi final + ekspor PNG semua ukuran &amp; .icns untuk app bundle.</text>
+</svg>

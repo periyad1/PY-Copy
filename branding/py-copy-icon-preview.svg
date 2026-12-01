@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 560" font-family="SF Pro Display, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1A1740"/><stop offset="1" stop-color="#5B3FA8"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.20"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <symbol id="ic" viewBox="0 0 1024 1024">
+      <rect x="96" y="96" width="832" height="832" rx="190" fill="url(#bg)"/>
+      <rect x="96" y="96" width="832" height="420" rx="190" fill="url(#sheen)"/>
+      <g stroke="#C4B5FD" stroke-width="9" fill="none" opacity="0.55" stroke-linecap="round">
+        <path d="M150 250 H250"/><path d="M874 760 H770"/>
+      </g>
+      <g fill="#C4B5FD" opacity="0.9"><circle cx="150" cy="250" r="16"/><circle cx="874" cy="760" r="16"/></g>
+      <rect x="420" y="250" width="300" height="400" rx="54" fill="#ffffff" opacity="0.20"/>
+      <rect x="420" y="250" width="300" height="400" rx="54" fill="none" stroke="#C4B5FD" stroke-width="10" opacity="0.85"/>
+      <rect x="320" y="330" width="300" height="400" rx="54" fill="#F3EEFF" stroke="#4C2E8E" stroke-width="12"/>
+      <g fill="#8A6FD4"><circle cx="372" cy="388" r="12"/><circle cx="410" cy="388" r="12"/></g>
+      <text x="470" y="590" text-anchor="middle" font-size="200" font-weight="800" fill="#3B2A7A" letter-spacing="-8">PY</text>
+      <rect x="372" y="648" width="196" height="16" rx="8" fill="#C9BBEC"/>
+    </symbol>
+  </defs>
+
+  <rect width="980" height="560" fill="#f6f7f9"/>
+  <text x="40" y="54" font-size="26" font-weight="700" fill="#1b2430">PY-Copy — ikon final (C + dua kartu)</text>
+
+  <use href="#ic" x="40" y="90" width="360" height="360"/>
+  <text x="220" y="486" text-anchor="middle" font-size="18" fill="#5a6572">utama</text>
+
+  <!-- size previews -->
+  <use href="#ic" x="470" y="110" width="160" height="160"/>
+  <text x="550" y="296" text-anchor="middle" font-size="16" fill="#5a6572">128</text>
+
+  <use href="#ic" x="690" y="150" width="96" height="96"/>
+  <text x="738" y="296" text-anchor="middle" font-size="16" fill="#5a6572">64</text>
+
+  <use href="#ic" x="840" y="178" width="48" height="48"/>
+  <text x="864" y="296" text-anchor="middle" font-size="16" fill="#5a6572">32</text>
+
+  <text x="470" y="360" font-size="18" fill="#1b2430" font-weight="600">Kartu depan = PY (hero), kartu belakang = duplikat/copy.</text>
+  <text x="470" y="390" font-size="18" fill="#1b2430" font-weight="600">Aksen node + jalur = identitas sirkuit keluarga PY.</text>
+  <text x="470" y="440" font-size="16" fill="#5a6572">Oke? Saya ekspor PNG 16–1024 + .icns untuk app bundle,</text>
+  <text x="470" y="464" font-size="16" fill="#5a6572">dan versi PNG untuk README/GitHub.</text>
+</svg>
